@@ -1,0 +1,1074 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A11y Live Accessibility Report</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; margin: 0; padding: 20px; }
+        .header { border-bottom: 2px solid #e1e5e9; padding-bottom: 20px; margin-bottom: 30px; }
+        .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px; }
+        .stat-card { background: #f8f9fa; border-radius: 8px; padding: 20px; text-align: center; }
+        .stat-number { font-size: 2em; font-weight: bold; margin-bottom: 5px; }
+        .error .stat-number { color: #dc3545; }
+        .warning .stat-number { color: #fd7e14; }
+        .info .stat-number { color: #0dcaf0; }
+        .violation { border: 1px solid #dee2e6; border-radius: 8px; margin-bottom: 20px; padding: 20px; }
+        .violation.error { border-left: 4px solid #dc3545; }
+        .violation.warning { border-left: 4px solid #fd7e14; }
+        .violation.info { border-left: 4px solid #0dcaf0; }
+        .violation-header { display: flex; justify-content: between; align-items: start; margin-bottom: 10px; }
+        .violation-title { font-weight: bold; font-size: 1.1em; margin: 0; }
+        .severity-badge { padding: 4px 8px; border-radius: 4px; color: white; font-size: 0.8em; margin-left: 10px; }
+        .severity-error { background: #dc3545; }
+        .severity-warning { background: #fd7e14; }
+        .severity-info { background: #0dcaf0; }
+        .element-info { background: #f8f9fa; padding: 10px; border-radius: 4px; margin: 10px 0; font-family: monospace; }
+        .suggestion { background: #d1ecf1; border: 1px solid #bee5eb; padding: 10px; border-radius: 4px; margin-top: 10px; }
+        code { background: #f8f9fa; padding: 2px 4px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🎯 A11y Live Accessibility Report</h1>
+        <p>Generated on 10/25/2025, 11:36:50 PM</p>
+    </div>
+
+    <div class="summary">
+        <div class="stat-card error">
+            <div class="stat-number">8</div>
+            <div>Errors</div>
+        </div>
+        <div class="stat-card warning">
+            <div class="stat-number">47</div>
+            <div>Warnings</div>
+        </div>
+        <div class="stat-card info">
+            <div class="stat-number">1</div>
+            <div>Info</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">56</div>
+            <div>Total Issues</div>
+        </div>
+    </div>
+
+    <h2>Violations by Category</h2>
+    <div class="category-summary">
+        <p><strong>forms:</strong> 2 issues</p><p><strong>aria:</strong> 5 issues</p><p><strong>multimedia:</strong> 1 issues</p><p><strong>color_contrast:</strong> 35 issues</p><p><strong>structural:</strong> 12 issues</p><p><strong>keyboard:</strong> 1 issues</p>
+    </div>
+
+    <h2>Detailed Results</h2>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Form Inputs Missing Labels</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>All form controls must have accessible labels</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#\:r19\:</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Form control is missing an accessible label</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Add a <label> element or aria-label attribute
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users won't know what information to enter in this field.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Invalid ARIA Attributes</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>ARIA attributes must be used correctly and have valid values</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#simple-tab-2</code><br>
+                <strong>Location:</strong> main content<br>
+                <strong>WCAG:</strong> 4.1.2
+            </div>
+            <p><strong>Issue:</strong> Element has invalid or misused ARIA attributes</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Review ARIA attribute usage and ensure proper implementation
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen readers may announce incorrect information or ignore the element entirely.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Invalid ARIA Attributes</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>ARIA attributes must be used correctly and have valid values</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div.MuiSelect-select.MuiSelect-outlined.MuiInputBase-input.MuiOutlinedInput-input.MuiInputBase-inputSizeSmall.css-182didf</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 4.1.2
+            </div>
+            <p><strong>Issue:</strong> Element has invalid or misused ARIA attributes</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Review ARIA attribute usage and ensure proper implementation
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen readers may announce incorrect information or ignore the element entirely.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Invalid ARIA Attributes</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>ARIA attributes must be used correctly and have valid values</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#location-tabpanel-1</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 4.1.2
+            </div>
+            <p><strong>Issue:</strong> Element has invalid or misused ARIA attributes</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Review ARIA attribute usage and ensure proper implementation
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen readers may announce incorrect information or ignore the element entirely.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Images Missing Alternative Text</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>All images must have alternative text for screen readers</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>img.MuiBox-root.css-1nbic85</code><br>
+                <strong>Location:</strong> header<br>
+                <strong>WCAG:</strong> 1.1.1
+            </div>
+            <p><strong>Issue:</strong> Image is missing alternative text</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Add descriptive alt attribute: <img alt="Description of image content">
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users will not understand what this image shows or why it's important.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Form Inputs Missing Labels</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>All form controls must have accessible labels</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>input.MuiSelect-nativeInput.css-1k3x8v3</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Form control is missing an accessible label</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Add a <label> element or aria-label attribute
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users won't know what information to enter in this field.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Invalid ARIA Attributes</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>ARIA attributes must be used correctly and have valid values</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div.MuiDrawer-root.MuiDrawer-modal.MuiModal-root.css-1gq2ub7</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 4.1.2
+            </div>
+            <p><strong>Issue:</strong> Element has invalid or misused ARIA attributes</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Review ARIA attribute usage and ensure proper implementation
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen readers may announce incorrect information or ignore the element entirely.</p>
+        </div>
+    
+        <div class="violation error">
+            <div class="violation-header">
+                <h3 class="violation-title">Invalid ARIA Attributes</h3>
+                <span class="severity-badge severity-error">ERROR</span>
+            </div>
+            <p>ARIA attributes must be used correctly and have valid values</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#location-tabpanel-0</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 4.1.2
+            </div>
+            <p><strong>Issue:</strong> Element has invalid or misused ARIA attributes</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Review ARIA attribute usage and ensure proper implementation
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen readers may announce incorrect information or ignore the element entirely.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#simple-tab-0</code><br>
+                <strong>Location:</strong> main content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>button.MuiButtonBase-root.MuiButton-root.MuiButton-outlined.MuiButton-outlinedPrimary.MuiButton-sizeMedium.MuiButton-outlinedSizeMedium.MuiButton-colorPrimary.MuiButton-root.MuiButton-outlined.MuiButton-outlinedPrimary.MuiButton-sizeMedium.MuiButton-outlinedSizeMedium.MuiButton-colorPrimary.css-ra1tyt</code><br>
+                <strong>Location:</strong> main content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>button.MuiButtonBase-root.MuiToggleButtonGroup-grouped.MuiToggleButtonGroup-groupedHorizontal.MuiToggleButton-root.Mui-selected.MuiToggleButton-sizeSmall.MuiToggleButton-secondary.MuiToggleButtonGroup-grouped.MuiToggleButtonGroup-groupedHorizontal.MuiToggleButtonGroup-firstButton.css-mwyg1g</code><br>
+                <strong>Location:</strong> main content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div[aria-label="Cluster\ of\ 3\ air\ quality\ monitors\,\ click\ to\ expand"]</code><br>
+                <strong>Location:</strong> main content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div[aria-label="Cluster\ of\ 2\ air\ quality\ monitors\,\ click\ to\ expand"]</code><br>
+                <strong>Location:</strong> main content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>button.MuiButtonBase-root.MuiButton-root.MuiButton-outlined.MuiButton-outlinedPrimary.MuiButton-sizeSmall.MuiButton-outlinedSizeSmall.MuiButton-colorPrimary.MuiButton-root.MuiButton-outlined.MuiButton-outlinedPrimary.MuiButton-sizeSmall.MuiButton-outlinedSizeSmall.MuiButton-colorPrimary.css-kd6scs</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>button.MuiButtonBase-root.MuiButton-root.MuiButton-contained.MuiButton-containedPrimary.MuiButton-sizeSmall.MuiButton-containedSizeSmall.MuiButton-colorPrimary.MuiButton-root.MuiButton-contained.MuiButton-containedPrimary.MuiButton-sizeSmall.MuiButton-containedSizeSmall.MuiButton-colorPrimary.css-1tz7eqe</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(1) > div > div:nth-of-type(2) > button:nth-of-type(2)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(1) > div > div:nth-of-type(2) > button:nth-of-type(3)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>button.MuiButtonBase-root.MuiTab-root.MuiTab-labelIcon.MuiTab-textColorPrimary.MuiTab-fullWidth.Mui-selected.css-g2kxnf</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>h6.MuiTypography-root.MuiTypography-h6.css-n7x49l</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>h6.MuiTypography-root.MuiTypography-subtitle1.css-1qnnjj0</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>h6.MuiTypography-root.MuiTypography-subtitle2.css-1h3p75r</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(4) > div > button > h6</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(1) > div > div:nth-of-type(1) > h6</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#pollutant-table-title-66f15d838ae8812f36267a94</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#pollutant-table-title-684845480732ab579996ec97</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#pollutant-table-title-66db1775d8b734bfd6b34a45</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#pollutant-table-title-662c08f79b68b007c7bb33c5</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#pollutant-table-title-66281a6caab7c3d856587f12</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(1) > span > div > span:nth-of-type(2)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(2) > span > div > span:nth-of-type(2)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(3) > span > div > span:nth-of-type(2)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(4) > span > div > span:nth-of-type(2)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div:nth-of-type(5) > span > div > span:nth-of-type(2)</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>span[aria-label="Air\ Quality\ Index\ 28\.0"]</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>span[aria-label="Air\ Quality\ Index\ 23\.0"]</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>span[aria-label="Air\ Quality\ Index\ 51\.0"]</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>span[aria-label="Air\ Quality\ Index\ 54\.0"]</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>span[aria-label="Air\ Quality\ Index\ 55\.0"]</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div.MuiButtonBase-root.MuiListItemButton-root.MuiListItemButton-gutters.MuiListItemButton-root.MuiListItemButton-gutters.css-19ivatg</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div[aria-label="Navigate\ to\ User\ Login"]</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div[aria-label="Navigate\ to\ Learn\ More"]</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div[aria-label="Navigate\ to\ FAQ\ \&\ Resources"]</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div[aria-label="Navigate\ to\ Admin"]</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>#pollutant-readings-title</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Improper Heading Structure</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Headings should follow logical hierarchy (h1, h2, h3, etc.)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>main > section > div:nth-of-type(6) > h3</code><br>
+                <strong>Location:</strong> sidebar → main content<br>
+                <strong>WCAG:</strong> 1.3.1
+            </div>
+            <p><strong>Issue:</strong> Heading level skips or breaks hierarchy</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Use headings in sequential order (h1 → h2 → h3)
+            </div>
+            <p><strong>👥 User Impact:</strong> Screen reader users rely on headings to navigate and understand page structure.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div.MuiListItemText-root.css-1kesc0a</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>li > div > div:nth-of-type(2) > span</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div > li:nth-of-type(1) > div > div:nth-of-type(2)</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>li:nth-of-type(1) > div > div:nth-of-type(2) > span</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div > li:nth-of-type(2) > div > div:nth-of-type(2)</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>li:nth-of-type(2) > div > div:nth-of-type(2) > span</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div > li:nth-of-type(3) > div > div:nth-of-type(2)</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>li:nth-of-type(3) > div > div:nth-of-type(2) > span</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>div > li:nth-of-type(4) > div > div:nth-of-type(2)</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation warning">
+            <div class="violation-header">
+                <h3 class="violation-title">Insufficient Color Contrast</h3>
+                <span class="severity-badge severity-warning">WARNING</span>
+            </div>
+            <p>Text must meet minimum color contrast ratios (4.5:1 for normal text)</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>li:nth-of-type(4) > div > div:nth-of-type(2) > span</code><br>
+                <strong>Location:</strong> navigation<br>
+                <strong>WCAG:</strong> 1.4.3
+            </div>
+            <p><strong>Issue:</strong> Text has insufficient color contrast ratio</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Increase contrast between text and background colors
+            </div>
+            <p><strong>👥 User Impact:</strong> Users with low vision or color blindness may not be able to read this text.</p>
+        </div>
+    
+        <div class="violation info">
+            <div class="violation-header">
+                <h3 class="violation-title">Missing Skip Navigation Links</h3>
+                <span class="severity-badge severity-info">INFO</span>
+            </div>
+            <p>Consider adding skip links to improve keyboard navigation</p>
+            <div class="element-info">
+                <strong>Element:</strong> <code>body</code><br>
+                <strong>Location:</strong> page content<br>
+                <strong>WCAG:</strong> 2.4.1
+            </div>
+            <p><strong>Issue:</strong> Consider adding skip navigation links</p>
+            <div class="suggestion">
+                <strong>💡 How to fix:</strong> Add skip links at the beginning of the page for keyboard users
+            </div>
+            <p><strong>👥 User Impact:</strong> This issue may prevent some users from accessing or understanding this content.</p>
+        </div>
+    
+
+</body>
+</html>
